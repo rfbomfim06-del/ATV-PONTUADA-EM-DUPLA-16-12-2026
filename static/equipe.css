@@ -23,6 +23,7 @@ body {
     margin: 0 auto 0 0;
     align-self: flex-start;
     display: block;
+    mix-blend-mode: screen;
 }
 h1 {
     text-align: center;
