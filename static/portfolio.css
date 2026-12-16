@@ -1,0 +1,24 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+    padding: 90px 20px 100px; /* espaço para o menu e o rodapé fixos */
+}
+
+.body-index    { background-color: #f8680b; }
+
+h1 {
+    text-align: justify;
+    font-size: 40px;
+    font-family: Impact, sans-serif;
+    margin-bottom: 10px;
+}
