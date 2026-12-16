@@ -14,6 +14,15 @@ body {
     padding: 90px 20px 100px; /* espaço para o menu e o rodapé fixos */
     background-image: url(../static/img/background.webp);
 }
+.logo{
+    flex:0 0 auto;
+    max-width: 160px;
+    width: 18%;
+    mix-blend-mode: multiply;
+    margin: 0 auto 0 0;
+    align-self: flex-start;
+    display: block;
+}
 h1 {
     text-align: center;
     font-size: 40px;
