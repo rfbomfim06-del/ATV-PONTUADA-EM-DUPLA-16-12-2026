@@ -35,7 +35,7 @@ h1 {
 }
 
 p {
-    text-align: justify;
+    text-align: center;
     font-size: 32px;
     color: rgba(255, 255, 255, 0.753);
     font-weight: 100;
@@ -46,18 +46,19 @@ img {
     max-width: 50%;
     height: auto;
     margin: 5px auto;
+    border-radius: 16px;
 }
 
 nav.menu {
     position: fixed;
     top: 0;
     left: 0;
-    bottom: auto;           /* Impede que o menu estique até o rodapé */
-    height: auto;           /* Garante que a altura seja apenas a dos botões */
+    bottom: auto;
+    height: auto;
     width: 100%;
     display: flex;
     justify-content: center;
-    align-items: center;    /* Impede que os botões estiquem verticalmente */
+    align-items: center;
     gap: 12px;
     padding: 15px;
     background-color: rgba(255, 255, 255, 0.55);
@@ -67,7 +68,7 @@ nav.menu {
 
 .botao {
     display: inline-block;
-    height: auto;           /* Garante que o botão não herde altura de outro lugar */
+    height: auto;
     padding: 10px 24px;
     background-color: rgba(0, 32, 177, 0.575);
     color: #ffffff;

@@ -46,8 +46,8 @@ img {
     max-width: 50%;
     height: auto;
     margin: 5px auto;
+    border-radius: 16px;
 }
-
 nav.menu {
     position: fixed;
     top: 0;
